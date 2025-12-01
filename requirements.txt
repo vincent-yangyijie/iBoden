@@ -1,0 +1,38 @@
+# Core dependencies for Combinatorial Creativity Agent
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Scientific computing and optimization
+scipy>=1.7.0
+scikit-learn>=1.0.0
+
+# Deep learning for advanced features (optional)
+torch>=1.9.0
+
+# Data processing and visualization
+pandas>=1.3.0
+plotly>=5.0.0
+
+# Natural language processing (for paper analysis)
+nltk>=3.7.0
+spacy>=3.2.0
+
+# Development and testing
+pytest>=6.2.0
+black>=21.0.0
+flake8>=4.0.0
+
+# Documentation
+mkdocs>=1.2.0
+mkdocs-material>=8.0.0
+
+# For mermaid diagrams in README
+mkdocs-mermaid2-plugin>=0.6.0
+
+# Optional: For academic paper processing
+pypdf2>=2.0.0
+textract>=1.6.0
+
+# Optional: For advanced machine learning
+xgboost>=1.5.0
+lightgbm>=3.3.0
